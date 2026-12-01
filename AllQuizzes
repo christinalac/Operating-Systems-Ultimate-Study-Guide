@@ -1,0 +1,857 @@
+Key:
+(C) = Correct
+
+Quizz 1 Chapter 1: (I do not have access to what the right answers are)
+1. A bootstrap program loads the operating system kernel and starts execution.
+True
+False
+2. An OS is a control program.
+True
+False
+3. In symmetric multiprocessing, each processor is assigned a specific task.
+True
+False
+4. In asymmetric multiprocessing, each processor performs all tasks.
+True
+False
+5. A single-threaded process has more than one program counter.
+True
+False
+6. A DMA data transfer involves only one interrupt per block rather than per byte.
+True
+False
+7. In blocking I/O mode, the CPU is busy as it continues in the same program.
+True
+False
+8. In asymmetric clustering, one machine is in hot-standby mode and all other run applications.
+True
+False
+9. Caching improves performance by using ____________.
+Multiple processors
+The principle of temporal locality
+The principle of spatial locality
+The principles of both spatial locality and temporal locality
+10. Which of the following is not true (as a benefit) of an operating system?
+It makes the computer system convenient to use.
+It can detect errors in a program.
+It executes user programs and makes solving user problems easier.
+It uses the computer hardware in an efficient manner.
+11. Virtualization allows operating systems to run applications within other operating system environments.
+True
+False
+12. A distributed computing environment is a collection of separate, possibly heterogeneous, systems networked together.
+true
+False
+13. ____________allows execution of processes not completely in memory.
+Cache memory
+Main memory
+Virtual memory
+Read only memory
+14. A process is a program or a part of program in execution.
+True
+False
+15. Which of the following is not a process management activity?
+
+Handling of deadlocks
+
+Process synchronization
+
+Creation and deletion of files
+
+Process creation and deletion
+16. A device controller informs the CPU that it has finished its operation by an interrupt.
+true
+False
+17. An operating system is a resource allocator.
+true
+False
+
+Quiz 2 Chapter 2:
+1. The operating system is divided into a number of layers (levels), each built on top of lower layers.
+True (C)
+False
+2. Which of the following is not a Unix process control system call?
+wait()
+exit()
+getpid() (C)
+fork()
+3. Block and stack methods do not limit the number or length of parameters being passed.
+True (C)
+False
+4. The SYSGEN program is used to build system-specific compiled kernel of an operating system.
+True (C)
+False
+5. A ____________ locates the kernel, loads it into memory, and starts it.
+A linker program
+schedular program  
+loader programs
+bootstrap loader program (C)
+6. Emulation can allow an operating system to run on non-native hardware.
+True (C)
+False
+7. Which of the following are the resources an operating system manages?
+CPU cycles and file storage
+
+CPU cycles and main memory
+
+CPU cycles, main memory, file storage, and I/O devices (C)
+
+I/O devices, main memory, and file storage
+
+Quiz 3 Chapter 3: 
+1. Ordinary pipes in UNIX require a parent-child relationship between the communicating processes.
+True (C)
+False
+2. Which of the following system calls is used to have a new program loaded into the new process’s memory space?
+
+wait()
+
+fork()
+
+exit()
+
+exec() (C)
+3. Sockets are considered a high-level communications scheme.
+True 
+False (C)
+4. Which of the following memory space dynamically grows from high memory to low memory?
+stack section (C)
+
+text section
+
+heap section
+
+data section
+5. Ordinary pipes are unidirectional, allowing only one-way communication.
+True (C) 
+False
+6. For a single-processor system, there will never be more than one process in the Running state.
+True (C)
+false
+7. Which of the following data structure is used to manage the processes in Linux? 
+
+linked list (I think its this one)
+
+hash map
+
+tree
+
+stack
+8. Which of the following process state will be switched from “running” state when an interrupt occurs?
+terminated
+
+new
+
+ready (C)
+
+waiting
+9. All access to POSIX shared memory requires a system call.
+True 
+False (C)
+10. Which of the following is true in a Mach operating system? (I did not get this right)
+
+It is not designed for distributed systems.
+
+Multiple messages from the same sender are guaranteed an absolute ordering.
+
+The sending thread must return immediately if a mailbox is full.
+
+All messages have the same priority.
+11. Assume the shared buffer is implemented as a circular array with two logical pointers: in and out. The variable in points to the next free position in the buffer; out points to the first full position in the buffer. Which of the following is true?
+
+Both A and C
+
+The buffer is full when in == out; the buffer is empty when ((in + 1) % BUFFER SIZE) == out;
+
+The buffer is empty when in == out; the buffer is full when ((in + 1) % BUFFER SIZE) == out; (C)
+
+All the elements of the buffer can be used;
+12. The exec() system call creates a new process.
+True
+False (C)
+13. All processes in UNIX first translate to a zombie process upon termination.
+True (C)
+False
+14. Which of the following process state will be switched from “running” state when an interrupt occurs?
+
+terminated
+
+waiting
+
+ready (C)
+
+new
+15. The list of processes waiting to execute on a CPU is called a(n) ____.
+
+standby queue
+
+interrupt queue
+
+device queue
+
+ready queue (C) 
+16. The communication with named pipes requires parent-child relationship.
+True 
+False (C)
+17. Which of the following system calls is used to let the parent process create a child process?
+
+wait();
+
+fork(); (C)
+
+abort();
+
+exec().
+
+
+Quiz 4 Chapter 4: 
+1. Virtually all contemporary operating systems support kernel threads.
+True
+2. Which of the following information is shared when the flag CLONE_VM is set up?
+memory space
+3. Which of the following cancellation modes are supported by Pthreads?
+asynchronous mode
+
+off mode
+
+deferred mode 
+all of the above (C)
+4. Thread-local storage is inherently equivalent to local variables.
+False
+5. To associate each thread created using an implicit technique such as a thread pool, with its unique transaction identifier, we could use ____?
+thread-local storage
+6. The _____ model maps each user-level thread to one kernel thread.
+one-to-one 
+7. In multithreaded programs, the kernel informs an application about certain events using a procedure known as a(n) ____.
+upcall
+8. The trend in developing parallel applications is to use implicit threading.
+True
+9. Deferred cancellation is preferred over asynchronous cancellation.
+True
+10. One-to-one model provides more concurrency than the many-to-one model by allowing another thread to run when a thread makes a blocking system call.
+True
+11. When fork() is invoked, it is passed a set of flags that determine how much sharing is to take place between the parent and child tasks.
+False
+12. Amdahl's Law describes performance gains for applications with both a serial and parallel component.
+True
+13. Which of the following items are shared across multiple threads belonging to the same process?
+code, data, files
+14. Parallelism can be achieved on single-processor systems.
+False
+15. ____ is a thread library for Solaris that maps many user-level threads to one kernel thread.
+Green threads
+16. Which of the following is a method for implicit threading?
+thread pools
+OpenMP
+grand central dispatch
+all of the above (C)
+17. Which of the following is a synchronous signal?
+illegal memory access
+18. Task parallelism distributes threads and data across multiple computing cores.
+False
+19. Which of the following options to deliver signals in multithreaded program should be applied to a synchronous signal?
+deliver the signal to the thread to which the signal applies
+20. The default signal handler can be overridden by a user-defined signal handler.
+True
+21. The single benefit of a thread pool is to control the number of threads.
+False
+22. _____ is not considered a challenge when designing applications for multicore systems.
+Identifying data dependencies between tasks.
+
+Deciding which activities can be run in parallel
+
+Ensuring there is a sufficient number of cores (C) 
+
+Determining if data can be separated so that it is accessed on separate cores
+23. Which of the following options exist to deliver signals in multithreaded program? (It said i got it wrong but i dont knwo the right answer)
+
+deliver the signal to the thread to which the signal applies
+
+deliver the signal to certain threads in the process
+
+assign a specific thread to receive all signals for the process
+
+deliver the signal to every thread in the process
+
+
+Quiz 5 Chapter 5:
+1. The length of a time quantum assigned by the Linux CFS scheduler is dependent upon the relative priority of a task.
+False
+2. Which of the following system architectures involves multiprocessor scheduling?
+heterogeneous multiprocessing
+
+multicore CPUs
+
+all of the above (C) 
+
+NUMA systems
+
+multithreaded cores
+3. The Completely Fair Scheduler (CFS) is the default scheduler for Linux systems.
+True
+4. In Solaris, what is the time quantum (in milliseconds) of an interactive thread with priority 35?
+80
+5. Which of the following circumstances can cooperative scheduling take place?
+when a process switches from the running state to the waiting state
+6. Systems using a one-to-one model (such as Windows, Solaris , and Linux) schedule threads using process-contention scope (PCS).
+False
+7. The most complex scheduling algorithm is the multilevel feedback-queue algorithm.
+True
+8. Which of the following processes usually have highest priority?
+real-time processes
+9. Solaris and Windows assign higher-priority threads/tasks longer time quantums and lower-priority tasks shorter time quantums.
+Fakse
+10. In Solaris, if an interactive thread with priority 25 is waiting for I/O, what is its priority recalculated to when it is eligible to run again?
+52
+11. For interactive systems, it is more important to minimize ________.
+the variance in response time
+12. In hard real-time systems, interrupt latency must be bounded.
+True
+13. I/O-bound program typically has many short ______ and a CPU-bound program might have a few long __________.
+CPU burst, CPU burst
+14. What is the numeric priority of a Windows thread in the NORMAL_PRIORITY_CLASS with HIGHEST relative priority?
+10
+15. In Pthread real-time scheduling, the SCHED_FIFO class provides time slicing among threads of equal priority.
+False
+16. Windows 7 User-mode scheduling (UMS) allows applications to create and manage thread independently of the kernel
+True
+17. If the time quantum get too large, RR scheduling degenerates to __________?
+FCFS
+
+Quiz 6 Chapter 6:
+1. Assume count is a variable name, which of the following operations is atomic?
+none of the above (C) 
+
+count--
+
+count++
+
+both of the above
+2. The preemptive kernel is more suitable for real-time programming than non-preemptive kernel.
+True
+3. When mutex lock is implemented as a binary semaphore, what should its value be initialized to be?
+1
+4.Solutions to the critical section problem may suffer from liveness failures.
+True
+5. The counting semaphore is initialized to ___________.
+the number of resources available
+6. Under which of the following contention loads does traditional synchronization become faster than CAS-based synchronization?
+high concentration
+7. Mutex locks and counting semaphores are essentially the same thing.
+False
+8. A monitor is an abstract data type that is based on semaphore implementation.
+False
+9. Which of the following is true?
+Deadlock doesn’t imply starvation;
+10. Spinlocks are not appropriate for single-processor systems.
+false 
+
+Quiz 7 Chapter 7:
+1. In a single processor system running Windows, when the kernel accesses a global resource, it (Do not know right answer)
+
+masks all interrupts.
+
+uses spinlocks.
+
+atomic integers.
+
+uses a dispatcher object. 
+2. A notify( ) operation in Java monitors
+removes a process from the wait set and puts it in the entry set.
+3.In the monitor solution for dining-philosophers problem (Figure 7.7), a philosopher may start eating (do not have the right answer)
+in the beginning of the putdown( ) function
+
+All of the above.
+
+at the end of the pickup( ) function before exiting the function.
+
+after exiting the pickup( ) function and before entering the putdown( ) function.
+4. Dining philosophers problem is important because it represents a class of problems where multiple processes need to share multiple resources.
+true 
+5. A reader-writer lock gives preference to writer processes in the readers–writers problem.
+false
+6. Dispatcher objects in Windows are used for synchronization outside the kernel.
+true
+7. A reader-writer lock is useful when
+there are a significantly large number of reader processes attempting to read in the critical section.
+8. In the solution for bounded buffer problem using JAVA monitors (Figure 7.9), functions insert( ) and remove( ) are synchronized to ensure that
+at most one thread may enter or remove an item at any time.
+9. Each critical section must be assigned a different name in OpenMP.
+False
+10. Transactional memory may particularly be useful for multicore systems.
+True
+11.If a thread has the ownership of a Reentrant lock, it will block forever if it calls lock( ) before calling unlock( ).
+False
+12. A call to pthread_cond_signal() (used by POSIX threads, called Pthread) releases the associated mutex lock.
+False
+13. In JAVA, when a thread calls wait( ) inside a synchronized method,
+the thread releases the object lock, blocks and is put in the wait set.
+14.A critical section object in the user mode needs kernel intervention to ensure mutual exclusion.
+False
+15. The signal( ) operation in the example using JAVA condition variables ensures that the thread with the thread number turn (do not know right answer)
+
+does not block on await( ) even if hasn’t yet called this function.
+
+blocks on await( ) if it hasn’t yet called this function.
+
+that is blocked on await( ) is unblocked.
+
+that may be blocked on await( ) is unblocked.
+16. The solution for bounded buffer problem provided in Section 7.1.1 does not work correctly if there are more than one producer or consumer.
+True
+17. Alternate approaches such as transactional memory or OpenMP are useful, because (I dont have the right answer)
+
+All of the above.
+
+these approaches scale much better than synchronization mechanisms such as mutex locks and semaphores as the number of threads increases.
+
+developers do not need to identify race conditions when using these approaches.
+
+some race condition problems that cannot be solved using synchronization mechanisms such as mutex locks and semaphores can be solved using these alternate approaches.
+18. Which of the following is true about the two versions of readers-writers problem?
+In the first readers-writers problem, a writer may starve if a continuous series of readers arrive before the earlier readers exit their critical section.
+19.In JAVA, calling a synchronized method always blocks the calling thread.
+False
+20. A(n) ___________ is a sequence of read-write operations that are atomic. (I dont knwo the right answer)
+memory transaction
+
+atomic integer
+
+semaphore
+
+mutex lock
+21.A solution to the readers-writers problem that avoids starvation and allows some concurrency among readers is not possible.
+False
+22. A thread using POSIX condition variables, a thread
+must lock the associated mutex lock before calling pthread_cond_wait( ) and unlock it after calling pthread_cond_signal( ).
+23. A difference between software transactional memory (STM) and hardware transactional memory (HTM) is that
+HTM requires existing cache hierarchies and cache coherency protocols be modified, while STM does not.
+24. In Windows, a thread may get preempted while holding a spinlock.
+false
+25. JAVA provides support for both named and unnamed condition variables.
+False
+26. When the state for a dispatcher object moves to signaled, the Windows kernel (I dont have the right answer)
+
+moves a fixed number of threads (possibly greater than one) waiting on that object to ready state if the dispatcher object is a mutex object.
+
+moves all threads waiting on that object to ready state if the dispatcher object is an event object.
+
+moves a fixed number of threads (possibly greater than one) waiting on that object to ready state if the dispatcher object is an event object.
+
+moves all threads waiting on that object to ready state if the dispatcher object is a mutex object.
+
+Quiz 8 Chapter 8:
+1. A _____ could be preempted from a process. (I Don't Know the Answer)
+- CPU registers (C)
+- Semaphore
+- File lock
+- Mutex lock
+2. Suppose that there are ten resources available to three processes. At time 0, the following data is collected. The table indicates the process, the maximum number of resources needed by the process, and the number of resources currently owned by each process.
+3. If the sum of all needs for a resource type exceeds the available number of instances of that resource type, the system state is unsafe.
+False 
+4. Recovery from a deadlock works best when a single process can be identified whose termination will break the circular wait.
+True
+5. The circular-wait condition for a deadlock implies the hold-and-wait condition.
+-True
+6.Ordering resources and requiring the resources to be acquired in order prevents the circular wait from occurring and therefore prevents deadlock from occurring.
+True
+7. One necessary condition for deadlock is ____, which states that at least one resource must be held in a nonsharable mode.
+- Circular wait
+- No preemption
+- Hold and wait
+- Mutual exclusion (C)
+8. One necessary condition for deadlock is ______, which states that a resource can be released only voluntarily by the process holding the resource.
+- Mutual exclusion
+- No preemption (C)
+- Circular wait
+- Hold and wait
+9. A system will never enter a deadlocked state if:
+- The system chooses to ignore the problem altogether.
+- The system uses the detection and recovery technique.
+- None of the above.
+- The system uses the deadlock avoidance technique. (C)
+10. In a system resource-allocation graph, ____.
+- None of the above
+- A directed edge from a resource to a process is called a request edge.
+- A directed edge from a process to a resource is called an assignment edge.
+- A directed edge from a resource to a process is called an assignment edge. (C)
+11. Deadlock prevention using preempting allocated resources cannot be used for:
+- Database transactions
+- CPU registers
+- Memory
+- Mutexes (C)
+12. Deadlocks can be prevented only if:
+- All four necessary conditions cannot hold.
+- At least one of the four necessary conditions cannot hold. (C)
+- Circular wait condition cannot hold.
+- Mutual exclusion condition cannot hold.
+13. The banker's algorithm is useful in a system with multiple instances of each resource type.
+- True (C)
+- False
+14. Suppose that there are two resource types (R1 and R2) with five resources each available to four processes. At time 0, the following data is collected. The table indicates the process, the number of resources of each type currently allocated to the processes, and the current request of each resource type by each process. (I Don't Know the Answer)
+
+
+Quiz 9 Chapter 9: 
+1. Assume a system uses 2-level paging and has a TLB hit ratio of 90%. It requires 15 nanoseconds to access the TLB, and 85 nanoseconds to access main memory. What is the effective memory access time in nanoseconds for this system?
+- 30.5
+- 117 (C)
+- 22
+- 108.5
+2. In swapping with paging technique, individual pages of a process are swapped in or out.
+- True (C)
+- False
+3. Without a mechanism such as an address-space identifier, the TLB must be flushed during a context switch.
+- True (C)
+- False
+4. Mobile operating systems typically support swapping.
+- True
+- False (C)
+5. There is a 1:1 correspondence between the number of entries in the TLB and the number of entries in the page table.
+- True
+- False (C)
+6. A translation look-aside buffer is used to:
+- Size of the logical address space of the currently running process.
+- Store the address of the page table in memory.
+- Cache page table entries. (C)
+7. Reentrant code cannot be shared.
+- True
+- False (C)
+8. If the base register is loaded with value 12345 and limit register is loaded with value 1000, which of the following memory address access will not result in a trap to the operating system?
+- 12500 (C)
+- 12200
+- 12344
+- 13346
+9. The x86-64 architecture provides support for:
+- Three different page sizes using 3-level paging hierarchy.
+- Four different page sizes using 3-level paging hierarchy.
+- Four different page sizes using 4-level paging hierarchy.
+- Three different page sizes using 4-level paging hierarchy. (C)
+10. A frame table stores:
+- Total number of frames.
+- Which frames are allocated.
+- All of the above. (C)
+- Which frames are free.
+
+
+Quiz 10 Chpater 10: 
+1. Prepaging an executable program is much easier than prepaging a text file.
+- True (C)
+- False
+2. In which of the following cases, performance may be improved?
+- Designing array access pattern based on whether the arrays are stored in row-major or column-major order.
+- Avoid placing functions across page boundaries.
+- Placing frequently interacting components close to one another.
+- All of the above. (C)
+3. A page fault must be preceded by a TLB miss. (I Don't Know the Answer)
+- True (C)
+- False
+4. Which of the following is FALSE about reapers? (I Don't Know the Answer)
+- They may use any page replacement algorithm to swap out pages.
+- They may swap out pages even when there are ample free frames available. (C)
+- They may swap out a page from a process even when that process is not running.
+- They implement a global page replacement policy.
+5. Solaris uses both a local and global page replacement policy.
+- True (C)
+- False
+6. The current best practice to avoid thrashing is to include enough physical memory.
+- True (C)
+- False
+7. Suppose we have the following page accesses: 1 2 3 4 2 3 4 1 2 1 1 3 1 4 and that there are three frames within our system. Using the FIFO replacement algorithm, what is the number of page faults for the given reference string?
+- 13
+- 8 (C)
+- 10
+- 14
+8. Counting-based page replacement algorithms are not commonly used, because:
+- They only approximate LRU.
+- They do not approximate OPT replacement very well, even though they are easy to implement.
+- They do not approximate OPT replacement very well and their implementation is expensive. (C)
+- They are expensive to implement, even though they incur the least number of page faults.
+9. Given the reference string of page accesses: 1 2 3 4 2 3 4 1 2 1 1 3 1 3 and a system with three page frames, what is the final configuration of the three frames after the OPT algorithm is applied? (I Don't Know the Answer)
+- 1, 3, 4
+- 1, 2, 1
+- 2, 3, 4
+- 1, 2, 3 (C)
+10. Some operating systems keep a pool of free frames so that the frequency of page faults is lowered.
+- True (C)
+- False
+11. An advantage of virtual memory is that:
+- All of the above. (C)
+- A program can be much larger than the size of physical memory.
+- The programmers can concentrate on programming the problem instead of worrying about the amount of physical memory available.
+- It provides a way to execute a program that is only partially loaded in memory.
+12. Lock bit is NOT used for which of the following cases:
+- Some OS pages.
+- A new page that has just been brought in. (C)
+- The page that is being used for I/O.
+- A page that belongs to a high-priority process.
+13. Stack algorithms can never exhibit Belady's anomaly.
+- True (C)
+- False
+14. The buddy system for allocating kernel memory is very likely to cause fragmentation within the allocated segments.
+- True (C)
+- False
+15. The most preferred method of swapping a process is:
+- None of the above.
+- To demand-page from the file system initially but to write the pages to swap space as they are replaced. (C)
+- To copy an entire file to swap space at process startup and then perform demand paging from the swap space.
+- To swap using the file system.
+16. The instruction that causes a page fault needs to be re-executed after the fault has been handled.
+- True (C)
+- False
+
+
+Quiz 11 Chpater 11:
+1. Solid state disks (SSDs) commonly use the ___________ disk scheduling policy.
+- SCAN
+- FCFS
+- C-SCAN
+- None of the above (C)
+2. Which of the following disk head scheduling algorithms does not take into account the current position of the disk head?
+- All scheduling algorithms take into account the current position of the disk head.
+- SCAN
+- FCFS (C)
+- C-SCAN
+3. In asynchronous replication, each block is written locally and remotely before the write is considered complete.
+- True
+- False (C)
+4. In a swap map in Linux:
+- Counter value 5 indicates that the page slot is occupied and the page is shared by five processes. (C)
+- Counter value -5 indicates that the page slot was occupied by a page that was shared by five processes, and is now available.
+- Counter value -1 indicates that the page slot is available.
+- Counter value 0 indicates that the page slot is occupied by a swapped page.
+5. Disk controllers do not usually have a built-in cache.
+- True
+- False (C)
+6. Solid state disks (SSDs) commonly use the FCFS disk scheduling algorithm.
+- True (C)
+- False
+7. What are the two components of positioning time?
+- Effective transfer rate - transfer rate
+- Cylinder positioning time + disk arm positioning time
+- Seek time + rotational latency (C)
+- Transfer time + transfer rate
+8. RAID level 0 provides no redundancy.
+- True (C)
+- False
+9. Compared to USB, NVMe provides:
+- Neither higher throughput and lower latency.
+- Higher throughput, but higher latency.
+- Lower latency, but lower throughput.
+- Both higher throughput and lower latency. (C)
+10. In Solaris, swap space is only used as a backing store for pages of anonymous memory.
+- True
+- False (C)
+11. RAID level ____ is the most common parity RAID system.
+- 0
+- 0+1
+- 5 (C)
+- 4
+12. An advantage of SSDs over HDDs is:
+- SSDs are faster than HDDs.
+- B and C (C)
+- SSDs are cheaper per megabyte than HDDs.
+- SSDs are more reliable than HDDs.
+13. Number of sectors per track increases as we move from inner zone to outer zone, because:
+- The drive can decrease its rotation speed as the head moves from the outer to the inner tracks.
+- Angular velocity of disk rotation can remain constant. (C)
+- The drive can increase its rotation speed as the head moves from the outer to the inner tracks.
+- Angular velocity of disk rotation can vary.
+14. In general, SCAN disk head scheduling will involve less movement of the disk heads than C-SCAN disk head scheduling.
+- True (C)
+- False
+
+Quiz 12 Chapter 12: 
+1. A dedicated device cannot be used concurrently by several processes or threads.
+- True (C)
+- False
+2. An expansion bus is used to connect relatively high-speed devices to the main bus.
+- True
+- False (C)
+3. Which of the following principles is used to improve the efficiency of I/O?
+- All of the above. (C)
+- Increase concurrency by using DMA-knowledgeable controllers or channels to offload simple data copying from the CPU.
+- Move processing primitives into hardware, to allow their operation in device controllers to be concurrent with CPU and bus operation.
+- Reduce the number of times that data must be copied in memory while passing between device and application.
+4. In UNIX, part of a path name includes a device name.
+- True
+- False (C)
+5. Which of the following is TRUE about a serial port controller and a fibre channel (FC) bus controller?
+- All of the above. (C)
+- Both FC bus controller and serial port controller are often implemented as separate circuit boards.
+- Both FC bus controller and serial port controller are used in PCs.
+- A serial-port controller is a simple device controller, while an FC bus controller is complex.
+6. A maskable interrupt can never be disabled.
+- True
+- False (C)
+7. Which of the following is NOT a technique used for managing power consumption in mobile devices?
+- Chilling with natural sources such as lake water, and solar panels. (C)
+- Power collapse.
+- Wakelocks.
+- Component-level power management.
+8. An I/O system call returns a one-bit information about the status of the call.
+- True
+- False (C)
+9. Escape (or back door) in application I/O interface:
+- Transparently passes arbitrary commands from an application to a device driver. (C)
+- Allows access to a few additional devices, such as a time-of-day clock and a timer.
+- Enables managing of devices with widely varying speeds ranging from a few bytes per second to gigabytes per second.
+- Allows a user to interrupt a device at any time.
+10. In DMA-based I/O:
+- Interrupt mechanism is not used.
+- Cycle stealing can slow down the CPU computation, but off-loading the data-transfer work to a DMA controller generally improves the total system performance. (C)
+- Data is transferred to/from a single block of memory, but not to/from multiple blocks.
+- CPU is relieved from data transfer and is interrupted after every word has been transferred to initiate the next word transfer.
+11. In polling I/O, the main inefficiency comes from:
+- The slow data transfer rate between a device and the host.
+- The hardware controller when it notifies the CPU that the device is ready for service.
+- Polling when it is attempted repeatedly yet rarely finds a device ready for service. (C)
+- The basic polling operation that may be comprised of several CPU instructions.
+12. Technique used to improve I/O efficiency by temporarily storing copies of data is called:
+- Buffering.
+- Spooling.
+- Caching. (C)
+- Memory mapping.
+13. Vectored I/O allows one system call to perform multiple I/O operations involving a single location.
+- True
+- False (C)
+14. A current trend in I/O device technology and I/O subsystem is:
+- There is an increasingly broad variety of I/O devices. (C)
+- New devices are similar to the previous I/O devices that makes it easier to incorporate them in operating systems.
+- All of the above.
+- To encapsulate the oddities of different I/O devices, the device drivers present device-specific interface for each device to the I/O subsystem.
+
+Quiz 13 Chapter 13:
+1. UNIX systems employ ________________________.
+- Single-level directory
+- General graph directory
+- Two-level tree directory
+- Acyclic-graph directory (C)
+2. Reading and writing a file operations use the same current-file-position pointer.
+- True (C)
+- False
+3. The length of a logical record is fixed for a given operating system.
+- True
+- False (C)
+4. Acyclic-graph directory structure _______________________.
+- Allows to share files and directories (C)
+- Allows the sharing of files, but prohibits to share directories
+- Prohibits the sharing of files, but allows to share directories
+- Prohibits the sharing of files and directories
+5. create() system call uses open-file table.
+- True (C)
+- False
+6. A relative path name defines a path from _________________________.
+- From the UFD (user file directory)
+- From the MFD (master file directory)
+- The root directory
+- The current directory (C)
+7. Manipulating files through memory rather than using the read() and write() system calls __________________.
+- Complicates, but retards file access and usage
+- Simplifies, but retards file access and usage
+- Simplifies and speeds up file access and usage (C)
+- Is not recommended for single-processor operating systems
+8. Is the set of the file’s attributes the same for each operating system?
+- True
+- False (C)
+9. File’s _______ is a unique tag identifies the file within the file system.
+- Name
+- Identifier (C)
+- Location
+- Type
+10. In two-level directory structure, the system’s master file directory (MFD) is searched when a user logs in.
+- True (C)
+- False
+
+Quiz 14 Chapter 14: 
+1. The basic file systems _______________.
+- Is responsible for protection.
+- Reads and writes physical blocks on the storage device. (C)
+- Manages directory structure.
+- Tracks unallocated blocks and provides them when required.
+2. Sequential access can be optimized by:
+- Free-behind technology.
+- None of the above.
+- Read-ahead technology.
+- All of the above. (C)
+3. Unified virtual memory uses _____________ to cache both process pages and file data.
+- Buffer caching.
+- Page caching. (C)
+- Double caching.
+- Disk block caching.
+4. WAFL (write-anywhere file layout):
+- Is a distributed file system. (C)
+- Can provide files via NFS, but not via CIFS.
+- Cannot provide files via NFS.
+- Is a file system dedicated to single-user operating systems.
+5. The FAT method ______________. (I Don't Know the Answer)
+- Incorporates free-block accounting into the allocation data structure. (C)
+- Employs space maps to manage information about free blocks.
+- Keeps information about the block where bit vector is stored.
+- Does not store information about free blocks.
+6. What is the size of the bit vector of a 1 TB disk with 512-byte blocks?
+- 28 MB
+- 2 MB (C)
+- 28 MB
+- 8 MB
+7. Using ____-bit pointers limits the size of a file to 4 GB.
+- 128
+- 32 (C)
+- 64
+- 256
+8. The basic file systems _______________.
+- Manages directory structure.
+- Is responsible for protection.
+- Tracks unallocated blocks and provides them when required.
+- Reads and writes physical blocks on the storage device. (C)
+9. WAFL (write-anywhere file layout):
+- Is a distributed file system. (C)
+- Is a file system dedicated to single-user operating systems.
+- Can provide files via NFS, but not via CIFS.
+- Cannot provide files via NFS.
+10. UNIX inode is an example of _______.
+- An index file.
+- An indexed allocation. (C)
+- A linked allocation.
+- A contiguous allocation.
+
+Quiz 15 Chpater 15: 
+1. The root-partition:
+- Contains an operating system kernel and it is not necessary to be mounted.
+- Contains a list of the operating systems which may be booted.
+- Contains an operating system kernel and it is mounted during boot time. (C)
+- Does not contain the operating system kernel, but it is the first mounted file system during boot time.
+2. A file may be associated with several images at the same time in:
+- File systems consistent with UNIX Semantics.
+- File systems consistent with NFS (Network File System) Semantics.
+- File systems consistent with Session Semantics. (C)
+- File systems consistent with Windows Semantics.
+3. Which UNIX inodes and/or vnodes used by the Virtual File System (VFS) have a file representation structure?
+- UNIX inodes are not unique designators for a single file system.
+- Vnodes are unique file designators for remote file systems only.
+- Vnodes are wide network unique file designators.
+- UNIX inodes and vnodes are unique designators within a single file system only. (C)
+4. An NFS (Network File System) is built on an RPC (Remote Procedure Call) system.
+- True (C)
+- False
+5. Each system should have at least one file system which is bootable.
+- True (C)
+- False
+6. You can access a file in an unmounted file system.
+- True
+- False (C)
+7. In file systems consistent with Session Semantics, the changes in a file are made visible to new sessions only, but are not seen by current sessions.
+- True (C)
+- False
+8. NFS (Network File System):
+- Is consistent with UNIX Semantics.
+- Is not fully consistent with UNIX Semantics. (C)
+- Is consistent with Session Semantics.
+- Is consistent with Immutable-Shared-Files Semantics.
+9. The NFS protocol:
+- Provides concurrency control mechanisms.
+- May provide concurrency control mechanisms.
+- Does not provide concurrency control mechanisms. (C)
+- Does not provide concurrency control mechanisms except file locking.
+10. A disk drive may have many partitions, each of which contains a different file system.
+- True (C)
+- False
